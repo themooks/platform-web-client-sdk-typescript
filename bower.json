@@ -1,0 +1,26 @@
+
+{
+    "name": "purecloud-platform-web-client-v2",
+    "homepage": "https://github.com/themooks/platform-web-client-sdk-typescript",
+    "authors": [
+        "Genesys Developer Evangelists"
+    ],
+    "description": "A Typescript library for Web browsers to interface with the PureCloud Platform API",
+    "main": [
+        "build/web/purecloud-platform-client-v2.js",
+        "build/web/purecloud-platform-client-v2.min.js"
+    ],
+    "moduleType": [
+        "globals"
+    ],
+    "license": "MIT",
+    "ignore": [
+        ".*",
+        "src",
+        "docs",
+        "spec",
+        "templates",
+        "tutorials",
+        "*.*"
+    ]
+}
